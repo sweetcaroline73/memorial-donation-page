@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Donate in Memory of Laszlo Peter Szabo</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #f9f7f6;
+      color: #333;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      text-align: center;
+      padding: 20px;
+    }
+    .container {
+      background: #ffffff;
+      padding: 30px 40px;
+      border-radius: 12px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+      max-width: 480px;
+      width: 100%;
+    }
+    .portrait {
+      width: 180px;
+      height: auto;
+      border-radius: 12px;
+      margin-bottom: 20px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    }
+    h1 {
+      color: #5a3e36;
+      margin-bottom: 15px;
+    }
+    p {
+      font-size: 1.1rem;
+      line-height: 1.6;
+      margin-bottom: 25px;
+      color: #555;
+    }
+    .section {
+      margin-bottom: 30px;
+    }
+    .label {
+      font-weight: 600;
+      color: #5a3e36;
+      margin-bottom: 8px;
+      font-size: 1rem;
+    }
+    .info {
+      font-size: 1.1rem;
+      background: #f0e9e4;
+      padding: 12px 20px;
+      border-radius: 8px;
+      user-select: all;
+      font-family: monospace, monospace;
+    }
+    .thankyou {
+      font-style: italic;
+      color: #7b6a63;
+    }
+    footer {
+      margin-top: 20px;
+      font-size: 0.9rem;
+      color: #aaa;
+    }
+  </style>
+</head>
+<body>
+  <div class="container" role="main">
+    <img src="dad-image.png" alt="Laszlo Peter Szabo" class="portrait" />
+    <h1>Donate in Memory of Laszlo Peter Szabo</h1>
+    <p>In lieu of flowers, the family invites you to make a donation to the Hungarian <strong>St. Elizabeth Home</strong>, where Laszlo spent his final months.</p>
+
+    <div class="section">
+      <div class="label">➡️ PayID (ABN):</div>
+      <div class="info">28602121853</div>
+      <div class="label" style="margin-top:12px;">Reference:</div>
+      <div class="info">In memory of Laszlo Peter Szabo</div>
+    </div>
+
+    <div class="section">
+      <div class="label">🏦 Bank Transfer Option</div>
+      <div class="info">
+        BSB: 032-071<br />
+        Account Number: 562 752<br />
+        Account Name: St Elizabeth Home
+      </div>
+    </div>
+
+    <p class="thankyou">Thank you for your kindness and generosity.</p>
+
+    <footer>Created with care to honour Laszlo’s memory.</footer>
+  </div>
+</body>
+</html>
